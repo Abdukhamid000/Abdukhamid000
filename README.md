@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer · React · TypeScript · Node.js
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=640&lines=4%2B+years+of+frontend+experience;Open-source+contributor;LeetCode+problem+solver;Book+reader+%26+lifelong+learner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=640&lines=4%2Byears+of+frontend+experience;Open-source+contributor;LeetCode+problem+solver;Book+reader+%26+lifelong+learner" alt="Typing SVG" />
 
 </div>
 
