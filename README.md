@@ -1,90 +1,27 @@
-<div align="center">
+# Hi, I'm Abduhamid 👋
 
-# Hi there, I'm Abduhamid 👋
+I'm a full-stack developer from Tashkent, and I just enjoy building things.
 
-### Full-Stack Developer · React · TypeScript · Node.js
+Tools change, so I don't get attached to them. I care about understanding the problem, making something that works, and seeing people use it. These days that usually means TypeScript, React, and Node.js.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=640&lines=4+years+of+frontend+experience;Open-source+contributor;LeetCode+problem+solver;Book+reader+%26+lifelong+learner" alt="Typing SVG" />
+## Things I've built
 
-</div>
+- **LoadUp360:** a US trucking platform where dispatchers follow their drivers on a live map
+- **IT Park residency platform:** large application forms with saved drafts and document uploads, plus screens for the staff who approve them
+- **[studyin-uzbekistan.uz](https://studyin-uzbekistan.uz):** a government website for international students
 
----
+## Building now
 
-I'm a software developer with **4 years of professional frontend development experience**, currently building a full-stack e-commerce application from the ground up.
+A full-stack e-commerce platform from scratch: database, API, and frontend. It's also how I'm learning more about system design and networking.
 
-My experience includes production web applications, interactive dashboards, real-time maps, and modern frontend architectures.
+## Open source
 
----
+I contribute to [New Expensify](https://github.com/Expensify/App), an open-source expense app. You can see [my pull requests here](https://github.com/Expensify/App/pulls?q=is%3Apr+author%3AAbdukhamid000).
 
-## 🛠️ Tech Stack
+## Away from work
 
-<div align="center">
+I read a lot of books and solve problems on [LeetCode](https://leetcode.com/u/Abduhamid000/).
 
-**Frontend**
+## Say hi
 
-<img src="https://skillicons.dev/icons?i=react,vue,nextjs,ts,js,html,css" />
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,linux,bash,postman" />
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-- Backend engineering and system architecture
-- Database design and optimization
-- Computer networking and infrastructure
-
-## 🔭 Currently Working On
-
-- Building a full-stack e-commerce platform from scratch
-- Designing backend architecture, database schemas, and REST APIs
-- Improving my understanding of networking and distributed systems
-
-## 🤝 Open Source
-
-I'm a contributor to the public **[App](https://github.com/Abdukhamid000/App)** repository — collaborating on code, reviewing changes, and helping shape the project.
-
-## 🧩 Problem Solving
-
-I enjoy sharpening my algorithms and data structures skills on **[LeetCode](https://leetcode.com/u/Abduhamid000/)** — because clean, efficient code matters everywhere.
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Abduhamid000?theme=dark&font=Karma&ext=activity)](https://leetcode.com/u/Abduhamid000/)
-
-</div>
-
-## 📚 Beyond Code
-
-- 📖 Avid reader — books keep me curious and sharp
-- 🧠 Lifelong learner — always exploring new technologies, ideas, and disciplines
-- 🧩 Occasional LeetCode grinder — small daily wins
-- 💬 Happy to talk about frontend development, React, Vue.js, TypeScript, and web application architecture
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abduhamid-tolipov-95505b215/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdukhamid000)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abduhamid000/)
-
-</div>
-
----
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abdukhamid000&show_icons=true&theme=radical&hide_border=true)
-
-</div>
+[Portfolio](https://abduhamid.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abduhamid-tolipov/) · [Email](mailto:abdukhamid000@gmail.com)
