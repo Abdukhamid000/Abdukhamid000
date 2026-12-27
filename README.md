@@ -12,7 +12,7 @@ Tools change, so I don't get attached to them. I care about understanding the pr
 
 ## Building now
 
-A full-stack e-commerce platform from scratch: database, API, and frontend. It's also how I'm learning more about system design and networking.
+A full-stack apps from scratch: database, API, and frontend. It's also how I'm learning more about system design and networking.
 
 ## Open source
 
